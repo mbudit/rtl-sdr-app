@@ -1,0 +1,17 @@
+# Coverage Mapper – Python Dependencies
+# Install all with:  pip install -r requirements.txt
+
+# ── RTL-SDR ───────────────────────────────────
+pyrtlsdr          # RTL-SDR Python wrapper (requires librtlsdr drivers)
+
+# ── GPS ───────────────────────────────────────
+winsdk            # Windows Location API  (Windows only, for GPS_SOURCE="windows")
+gpsd-py3          # gpsd client           (for GPS_SOURCE="gpsd")
+pyserial          # Serial port access    (for GPS_SOURCE="nmea")
+pynmea2           # NMEA sentence parser  (for GPS_SOURCE="nmea")
+
+# ── Map & Visualisation ───────────────────────
+folium            # Interactive HTML maps (Leaflet.js wrapper)
+
+# ── Core (usually pre-installed) ─────────────
+numpy             # IQ sample processing
